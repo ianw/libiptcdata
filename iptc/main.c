@@ -530,7 +530,7 @@ main (int argc, char ** argv)
 	unsigned char * outbuf;
 	int buflen = 256 * 256;
 	IptcFormat format;
-	char c;
+	int c;
 	int modified = 0;
 	int add_encoding = 0;
 	int add_version = 0;
